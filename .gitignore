@@ -32,3 +32,8 @@ pnpm-debug.log*
 # Misc
 *.local
 .cache/
+.worktrees/
+
+# Claude Code internals
+.hermes/
+.claude/
